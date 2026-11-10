@@ -1,0 +1,568 @@
+{
+  "status": "completed",
+  "smoke": false,
+  "seed": 42,
+  "catalog_size": 14614,
+  "train_users": 9888,
+  "train_pairs": 722647,
+  "validation_users": 2100,
+  "test_users": 2101,
+  "winner_by_validation_ndcg_5": "Item CF",
+  "results": {
+    "Popularity": {
+      "config": {},
+      "validation_5": {
+        "precision_at_10": 0.352476190476192,
+        "recall_at_10": 0.06997283186509244,
+        "ndcg_at_10": 0.39554740471403377,
+        "hit_rate_at_10": 0.8166666666666667,
+        "coverage_at_10": 0.0010264130286027097,
+        "unique_recommended_artists": 15,
+        "users": 2100,
+        "all_zero_score_queries": 0,
+        "mean_genre_jaccard_at_10": 0.17721928989071223
+      },
+      "validation_3": {
+        "precision_at_10": 0.36119047619047817,
+        "recall_at_10": 0.06881509515186769,
+        "ndcg_at_10": 0.4046632115806406,
+        "hit_rate_at_10": 0.8252380952380952,
+        "coverage_at_10": 0.0008895579581223484,
+        "unique_recommended_artists": 13,
+        "users": 2100,
+        "all_zero_score_queries": 0,
+        "mean_genre_jaccard_at_10": 0.1717772834437589
+      },
+      "test_5": {
+        "precision_at_10": 0.34245597334602756,
+        "recall_at_10": 0.06880837441940311,
+        "ndcg_at_10": 0.38642670481268493,
+        "hit_rate_at_10": 0.8086625416468348,
+        "coverage_at_10": 0.0008895579581223484,
+        "unique_recommended_artists": 13,
+        "users": 2101,
+        "all_zero_score_queries": 0,
+        "mean_genre_jaccard_at_10": 0.17812604039984142
+      },
+      "test_3": {
+        "precision_at_10": 0.351404093288912,
+        "recall_at_10": 0.0672024872150418,
+        "ndcg_at_10": 0.3960938674569619,
+        "hit_rate_at_10": 0.820561637315564,
+        "coverage_at_10": 0.0008895579581223484,
+        "unique_recommended_artists": 13,
+        "users": 2101,
+        "all_zero_score_queries": 0,
+        "mean_genre_jaccard_at_10": 0.17191267820522418
+      }
+    },
+    "Genre Jaccard": {
+      "config": {},
+      "validation_5": {
+        "precision_at_10": 0.17933333333333362,
+        "recall_at_10": 0.03517359052942947,
+        "ndcg_at_10": 0.19070221871027904,
+        "hit_rate_at_10": 0.7566666666666667,
+        "coverage_at_10": 0.10031476666210483,
+        "unique_recommended_artists": 1466,
+        "users": 2100,
+        "all_zero_score_queries": 0,
+        "mean_genre_jaccard_at_10": 0.31499806133054553
+      },
+      "validation_3": {
+        "precision_at_10": 0.14447619047618998,
+        "recall_at_10": 0.027113960599580576,
+        "ndcg_at_10": 0.1536813890267458,
+        "hit_rate_at_10": 0.6623809523809524,
+        "coverage_at_10": 0.16853701929656495,
+        "unique_recommended_artists": 2463,
+        "users": 2100,
+        "all_zero_score_queries": 0,
+        "mean_genre_jaccard_at_10": 0.36696021662581535
+      },
+      "test_5": {
+        "precision_at_10": 0.183674440742504,
+        "recall_at_10": 0.03616651891179873,
+        "ndcg_at_10": 0.1952841014558575,
+        "hit_rate_at_10": 0.7682056163731557,
+        "coverage_at_10": 0.09737238264677707,
+        "unique_recommended_artists": 1423,
+        "users": 2101,
+        "all_zero_score_queries": 0,
+        "mean_genre_jaccard_at_10": 0.3151512918289022
+      },
+      "test_3": {
+        "precision_at_10": 0.14635887672536846,
+        "recall_at_10": 0.02832675908382364,
+        "ndcg_at_10": 0.15755983905882992,
+        "hit_rate_at_10": 0.6882436934792956,
+        "coverage_at_10": 0.16675790338032023,
+        "unique_recommended_artists": 2437,
+        "users": 2101,
+        "all_zero_score_queries": 0,
+        "mean_genre_jaccard_at_10": 0.36358192143895296
+      }
+    },
+    "Content KNN": {
+      "config": {
+        "min_df": 2,
+        "genre_weight": 0.7,
+        "tag_weight": 0.30000000000000004
+      },
+      "validation_5": {
+        "precision_at_10": 0.07480952380952303,
+        "recall_at_10": 0.014998924305877912,
+        "ndcg_at_10": 0.08003407062156924,
+        "hit_rate_at_10": 0.44,
+        "coverage_at_10": 0.2756261119474476,
+        "unique_recommended_artists": 4028,
+        "users": 2100,
+        "all_zero_score_queries": 0,
+        "mean_genre_jaccard_at_10": 0.15247497178170652
+      },
+      "validation_3": {
+        "precision_at_10": 0.0660476190476185,
+        "recall_at_10": 0.012546327535998679,
+        "ndcg_at_10": 0.07158162972860445,
+        "hit_rate_at_10": 0.3919047619047619,
+        "coverage_at_10": 0.3448063500752703,
+        "unique_recommended_artists": 5039,
+        "users": 2100,
+        "all_zero_score_queries": 0,
+        "mean_genre_jaccard_at_10": 0.21043615829909132
+      },
+      "test_5": {
+        "precision_at_10": 0.0745835316515937,
+        "recall_at_10": 0.014819058032666916,
+        "ndcg_at_10": 0.08036165622983865,
+        "hit_rate_at_10": 0.45549738219895286,
+        "coverage_at_10": 0.2767893800465307,
+        "unique_recommended_artists": 4045,
+        "users": 2101,
+        "all_zero_score_queries": 0,
+        "mean_genre_jaccard_at_10": 0.15250018362695264
+      },
+      "test_3": {
+        "precision_at_10": 0.06563541170870962,
+        "recall_at_10": 0.012927718499031633,
+        "ndcg_at_10": 0.07132486994361271,
+        "hit_rate_at_10": 0.40647310804378867,
+        "coverage_at_10": 0.35418092240317506,
+        "unique_recommended_artists": 5176,
+        "users": 2101,
+        "all_zero_score_queries": 0,
+        "mean_genre_jaccard_at_10": 0.20813753977524332
+      }
+    },
+    "Item CF": {
+      "config": {
+        "neighbors": 100
+      },
+      "validation_5": {
+        "precision_at_10": 0.4583809523809524,
+        "recall_at_10": 0.09559503978992594,
+        "ndcg_at_10": 0.5013452707617548,
+        "hit_rate_at_10": 0.9447619047619048,
+        "coverage_at_10": 0.1293964691391816,
+        "unique_recommended_artists": 1891,
+        "users": 2100,
+        "all_zero_score_queries": 0,
+        "mean_genre_jaccard_at_10": 0.1918483944343669
+      },
+      "validation_3": {
+        "precision_at_10": 0.4238095238095247,
+        "recall_at_10": 0.08441732101809048,
+        "ndcg_at_10": 0.45974635998386487,
+        "hit_rate_at_10": 0.910952380952381,
+        "coverage_at_10": 0.17989599014643493,
+        "unique_recommended_artists": 2629,
+        "users": 2100,
+        "all_zero_score_queries": 0,
+        "mean_genre_jaccard_at_10": 0.20541330721938894
+      },
+      "test_5": {
+        "precision_at_10": 0.4537363160399818,
+        "recall_at_10": 0.09304779968730925,
+        "ndcg_at_10": 0.4930938155779241,
+        "hit_rate_at_10": 0.9405045216563541,
+        "coverage_at_10": 0.12672779526481456,
+        "unique_recommended_artists": 1852,
+        "users": 2101,
+        "all_zero_score_queries": 0,
+        "mean_genre_jaccard_at_10": 0.1933527752421956
+      },
+      "test_3": {
+        "precision_at_10": 0.4221799143265118,
+        "recall_at_10": 0.08398634929059719,
+        "ndcg_at_10": 0.45596281600858796,
+        "hit_rate_at_10": 0.9200380771061399,
+        "coverage_at_10": 0.17661146845490625,
+        "unique_recommended_artists": 2581,
+        "users": 2101,
+        "all_zero_score_queries": 0,
+        "mean_genre_jaccard_at_10": 0.2050921309961876
+      }
+    },
+    "Implicit ALS": {
+      "config": {
+        "factors": 32,
+        "regularization": 0.1,
+        "alpha": 20,
+        "iterations": 20,
+        "random_state": 42
+      },
+      "validation_5": {
+        "precision_at_10": 0.4216190476190482,
+        "recall_at_10": 0.09065769891767128,
+        "ndcg_at_10": 0.45011150562794466,
+        "hit_rate_at_10": 0.9533333333333334,
+        "coverage_at_10": 0.08471328862734365,
+        "unique_recommended_artists": 1238,
+        "users": 2100,
+        "all_zero_score_queries": 0,
+        "mean_genre_jaccard_at_10": 0.17781928816721554
+      },
+      "validation_3": {
+        "precision_at_10": 0.3776190476190495,
+        "recall_at_10": 0.07641188302753546,
+        "ndcg_at_10": 0.40165644119334554,
+        "hit_rate_at_10": 0.9185714285714286,
+        "coverage_at_10": 0.0936772957438073,
+        "unique_recommended_artists": 1369,
+        "users": 2100,
+        "all_zero_score_queries": 0,
+        "mean_genre_jaccard_at_10": 0.20010275572715772
+      },
+      "test_5": {
+        "precision_at_10": 0.4113279390766304,
+        "recall_at_10": 0.08540859771823245,
+        "ndcg_at_10": 0.43638217351533976,
+        "hit_rate_at_10": 0.9457401237505949,
+        "coverage_at_10": 0.08197618721773642,
+        "unique_recommended_artists": 1198,
+        "users": 2101,
+        "all_zero_score_queries": 0,
+        "mean_genre_jaccard_at_10": 0.17909791313115328
+      },
+      "test_3": {
+        "precision_at_10": 0.3688719657306058,
+        "recall_at_10": 0.07451844999027216,
+        "ndcg_at_10": 0.39052023982657447,
+        "hit_rate_at_10": 0.9090909090909091,
+        "coverage_at_10": 0.09292459285616532,
+        "unique_recommended_artists": 1358,
+        "users": 2101,
+        "all_zero_score_queries": 0,
+        "mean_genre_jaccard_at_10": 0.19959039568213097
+      }
+    }
+  },
+  "trials": [
+    {
+      "model": "Popularity",
+      "config": {},
+      "validation_5": {
+        "precision_at_10": 0.352476190476192,
+        "recall_at_10": 0.06997283186509244,
+        "ndcg_at_10": 0.39554740471403377,
+        "hit_rate_at_10": 0.8166666666666667,
+        "coverage_at_10": 0.0010264130286027097,
+        "unique_recommended_artists": 15,
+        "users": 2100,
+        "all_zero_score_queries": 0
+      }
+    },
+    {
+      "model": "Genre Jaccard",
+      "config": {},
+      "validation_5": {
+        "precision_at_10": 0.17933333333333362,
+        "recall_at_10": 0.03517359052942947,
+        "ndcg_at_10": 0.19070221871027904,
+        "hit_rate_at_10": 0.7566666666666667,
+        "coverage_at_10": 0.10031476666210483,
+        "unique_recommended_artists": 1466,
+        "users": 2100,
+        "all_zero_score_queries": 0
+      }
+    },
+    {
+      "model": "Content KNN",
+      "config": {
+        "min_df": 1,
+        "genre_weight": 0.5,
+        "tag_weight": 0.5
+      },
+      "validation_5": {
+        "precision_at_10": 0.06047619047619008,
+        "recall_at_10": 0.01270798070014953,
+        "ndcg_at_10": 0.06485139634295302,
+        "hit_rate_at_10": 0.37142857142857144,
+        "coverage_at_10": 0.256808539756398,
+        "unique_recommended_artists": 3753,
+        "users": 2100,
+        "all_zero_score_queries": 0
+      }
+    },
+    {
+      "model": "Content KNN",
+      "config": {
+        "min_df": 1,
+        "genre_weight": 0.7,
+        "tag_weight": 0.30000000000000004
+      },
+      "validation_5": {
+        "precision_at_10": 0.06785714285714219,
+        "recall_at_10": 0.01370117201823932,
+        "ndcg_at_10": 0.07242184823816035,
+        "hit_rate_at_10": 0.4076190476190476,
+        "coverage_at_10": 0.2732995757492815,
+        "unique_recommended_artists": 3994,
+        "users": 2100,
+        "all_zero_score_queries": 0
+      }
+    },
+    {
+      "model": "Content KNN",
+      "config": {
+        "min_df": 1,
+        "genre_weight": 0.3,
+        "tag_weight": 0.7
+      },
+      "validation_5": {
+        "precision_at_10": 0.05428571428571393,
+        "recall_at_10": 0.011852898204726963,
+        "ndcg_at_10": 0.05692172447329836,
+        "hit_rate_at_10": 0.3395238095238095,
+        "coverage_at_10": 0.24524428630080744,
+        "unique_recommended_artists": 3584,
+        "users": 2100,
+        "all_zero_score_queries": 0
+      }
+    },
+    {
+      "model": "Content KNN",
+      "config": {
+        "min_df": 2,
+        "genre_weight": 0.5,
+        "tag_weight": 0.5
+      },
+      "validation_5": {
+        "precision_at_10": 0.07333333333333264,
+        "recall_at_10": 0.015558205539899941,
+        "ndcg_at_10": 0.07862960352367172,
+        "hit_rate_at_10": 0.43714285714285717,
+        "coverage_at_10": 0.2690570685643903,
+        "unique_recommended_artists": 3932,
+        "users": 2100,
+        "all_zero_score_queries": 0
+      }
+    },
+    {
+      "model": "Content KNN",
+      "config": {
+        "min_df": 2,
+        "genre_weight": 0.7,
+        "tag_weight": 0.30000000000000004
+      },
+      "validation_5": {
+        "precision_at_10": 0.07480952380952303,
+        "recall_at_10": 0.014998924305877912,
+        "ndcg_at_10": 0.08003407062156924,
+        "hit_rate_at_10": 0.44,
+        "coverage_at_10": 0.2756261119474476,
+        "unique_recommended_artists": 4028,
+        "users": 2100,
+        "all_zero_score_queries": 0
+      }
+    },
+    {
+      "model": "Content KNN",
+      "config": {
+        "min_df": 2,
+        "genre_weight": 0.3,
+        "tag_weight": 0.7
+      },
+      "validation_5": {
+        "precision_at_10": 0.072666666666666,
+        "recall_at_10": 0.01562710823959703,
+        "ndcg_at_10": 0.07647891400008533,
+        "hit_rate_at_10": 0.43523809523809526,
+        "coverage_at_10": 0.26727795264814563,
+        "unique_recommended_artists": 3906,
+        "users": 2100,
+        "all_zero_score_queries": 0
+      }
+    },
+    {
+      "model": "Item CF",
+      "config": {
+        "neighbors": 25
+      },
+      "validation_5": {
+        "precision_at_10": 0.42900000000000055,
+        "recall_at_10": 0.09034212953323821,
+        "ndcg_at_10": 0.4704316634638027,
+        "hit_rate_at_10": 0.9276190476190476,
+        "coverage_at_10": 0.1527302586560832,
+        "unique_recommended_artists": 2232,
+        "users": 2100,
+        "all_zero_score_queries": 0
+      }
+    },
+    {
+      "model": "Item CF",
+      "config": {
+        "neighbors": 50
+      },
+      "validation_5": {
+        "precision_at_10": 0.44680952380952393,
+        "recall_at_10": 0.09354606609208604,
+        "ndcg_at_10": 0.48859823495789645,
+        "hit_rate_at_10": 0.9404761904761905,
+        "coverage_at_10": 0.1397290269604489,
+        "unique_recommended_artists": 2042,
+        "users": 2100,
+        "all_zero_score_queries": 0
+      }
+    },
+    {
+      "model": "Item CF",
+      "config": {
+        "neighbors": 100
+      },
+      "validation_5": {
+        "precision_at_10": 0.4583809523809524,
+        "recall_at_10": 0.09559503978992594,
+        "ndcg_at_10": 0.5013452707617548,
+        "hit_rate_at_10": 0.9447619047619048,
+        "coverage_at_10": 0.1293964691391816,
+        "unique_recommended_artists": 1891,
+        "users": 2100,
+        "all_zero_score_queries": 0
+      }
+    },
+    {
+      "model": "Implicit ALS",
+      "config": {
+        "factors": 32,
+        "regularization": 0.1,
+        "alpha": 20,
+        "iterations": 20,
+        "random_state": 42
+      },
+      "validation_5": {
+        "precision_at_10": 0.4216190476190482,
+        "recall_at_10": 0.09065769891767128,
+        "ndcg_at_10": 0.45011150562794466,
+        "hit_rate_at_10": 0.9533333333333334,
+        "coverage_at_10": 0.08471328862734365,
+        "unique_recommended_artists": 1238,
+        "users": 2100,
+        "all_zero_score_queries": 0
+      }
+    },
+    {
+      "model": "Implicit ALS",
+      "config": {
+        "factors": 64,
+        "regularization": 0.1,
+        "alpha": 20,
+        "iterations": 20,
+        "random_state": 42
+      },
+      "validation_5": {
+        "precision_at_10": 0.3940000000000006,
+        "recall_at_10": 0.0855425049000959,
+        "ndcg_at_10": 0.41680311014499916,
+        "hit_rate_at_10": 0.9404761904761905,
+        "coverage_at_10": 0.090529629122759,
+        "unique_recommended_artists": 1323,
+        "users": 2100,
+        "all_zero_score_queries": 0
+      }
+    },
+    {
+      "model": "Implicit ALS",
+      "config": {
+        "factors": 64,
+        "regularization": 0.01,
+        "alpha": 20,
+        "iterations": 20,
+        "random_state": 42
+      },
+      "validation_5": {
+        "precision_at_10": 0.39423809523809633,
+        "recall_at_10": 0.08557202511855187,
+        "ndcg_at_10": 0.41915221447082235,
+        "hit_rate_at_10": 0.9419047619047619,
+        "coverage_at_10": 0.08970849869987683,
+        "unique_recommended_artists": 1311,
+        "users": 2100,
+        "all_zero_score_queries": 0
+      }
+    },
+    {
+      "model": "Implicit ALS",
+      "config": {
+        "factors": 64,
+        "regularization": 0.1,
+        "alpha": 10,
+        "iterations": 20,
+        "random_state": 42
+      },
+      "validation_5": {
+        "precision_at_10": 0.3898571428571437,
+        "recall_at_10": 0.08372362102428162,
+        "ndcg_at_10": 0.41390408307581905,
+        "hit_rate_at_10": 0.9514285714285714,
+        "coverage_at_10": 0.07397016559463528,
+        "unique_recommended_artists": 1081,
+        "users": 2100,
+        "all_zero_score_queries": 0
+      }
+    },
+    {
+      "model": "Implicit ALS",
+      "config": {
+        "factors": 64,
+        "regularization": 0.1,
+        "alpha": 40,
+        "iterations": 20,
+        "random_state": 42
+      },
+      "validation_5": {
+        "precision_at_10": 0.39085714285714346,
+        "recall_at_10": 0.08522673639738118,
+        "ndcg_at_10": 0.41356721449259104,
+        "hit_rate_at_10": 0.9304761904761905,
+        "coverage_at_10": 0.1032571506774326,
+        "unique_recommended_artists": 1509,
+        "users": 2100,
+        "all_zero_score_queries": 0
+      }
+    }
+  ],
+  "processed_sha256": {
+    "artist_catalog.csv": "56d3d4bc3eec0d2227adea42f22382bd2c651a0564e857ff68bdb768922d31be",
+    "artist_profiles.jsonl": "71c79c45602ba3bc9eef39463467a2e733572d1e80429302bb98ab860ab5aa33",
+    "train_interactions.csv": "4c88f12297a2117283b78fba0c5115c9e1c0f8c9622c8b169c0debbfd6124806",
+    "user_split.csv": "16bd6a436e43467fd2d3c6fbf139b0d729943c0dc26f7dff9596095d9b4ee0ee",
+    "validation_queries.jsonl": "eae4f814b59b7f9e5aa29b6c06721f87940d878f5dcc5a1ca7eb3b8b8e036bcb",
+    "test_queries.jsonl": "a92beaf86c62e81dddbf32670bb865305b269aab53b7b410c727b398d2efbe32"
+  },
+  "versions": {
+    "python": "3.14.4",
+    "numpy": "2.4.4",
+    "scipy": "1.18.1",
+    "sklearn": "1.9.1",
+    "implicit": "0.7.3"
+  },
+  "notes": [
+    "Binary feedback, not explicit likes. Full common catalog; seeds excluded; equal-score ties favor train popularity then artist ID.",
+    "Offline random holdout recovers recorded artists, not future preferences.",
+    "Test data never selects configurations; primary metric validation NDCG@10 for 5 seeds.",
+    "Content uses equal seed weights and weighted mean of separate genre/tag cosine scores.",
+    "No raw file changes; model scores not probabilities."
+  ]
+}

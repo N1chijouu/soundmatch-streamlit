@@ -1,0 +1,23 @@
+{
+  "winner": "Item CF",
+  "selected": {
+    "Popularity": {},
+    "Genre Jaccard": {},
+    "Content KNN": {
+      "min_df": 2,
+      "genre_weight": 0.7,
+      "tag_weight": 0.30000000000000004
+    },
+    "Item CF": {
+      "neighbors": 100
+    },
+    "Implicit ALS": {
+      "factors": 32,
+      "regularization": 0.1,
+      "alpha": 20,
+      "iterations": 20,
+      "random_state": 42
+    }
+  },
+  "smoke": false
+}

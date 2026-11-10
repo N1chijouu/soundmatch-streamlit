@@ -1,0 +1,16 @@
+{
+  "app.py": "a3a63819caa67df7e29a36b606d147dae37731880ffded145b567a952bac018b",
+  "src/recommend.py": "125b883f5db6e570b4cbc6429f92e7e072bacc260b90dc0ffcebf811a7a25313",
+  ".streamlit/config.toml": "b287adfd5366c5a40b8f6d1a92c5d944e67eeac43e020d036345004fd34d8ca1",
+  "models/stage3/catalog.csv": "0d4c20a6fd7625c05122d4c11f47ce220b65b12a1e57c3e964567e078dabec4c",
+  "models/stage3/model_config.json": "d08d31c77a3f3c83e35d42f5e61bcabaa3ba10cfacc4e4536bd4ce4a1ff431db",
+  "models/stage3/popularity.npy": "04119dd5cba6fd4aba473575be890caeb9b4d35d25ce508f7623260ad955f86c",
+  "models/stage3/item_cf.npz": "305a4fc470914a08963da686716c19368ac528d202fefadfc550204d50f805d2",
+  "models/stage3/genre_baseline.npz": "3d7a87ee35e0809485b2f2044e40c5cae823606f5c8d500a07ec1eea4e787b4f",
+  "reports/training_report.json": "8b3fa3f71ec214546595c740ff5d705dc1ac9d283f33669259131f490a6b742a",
+  "data/processed/artist_profiles.jsonl": "6b16140ee3005b587b3e6d2713721d93de520662d2d15dca7153357035fcac9c",
+  "data/processed/song_metadata.csv": "8be04b2617b90b84ecb55d56dbc886c738470d42dc9fd6ff651e1c89764acff4",
+  "requirements.txt": "a7380ab11b536093938105b54e60b7138094b7a893d8bf38bf97a1dce69d2c22",
+  ".gitignore": "ab7ca4334abebfcc61d492002b471ef96ea36e145e0c933356b7ebc07d248365",
+  "README.md": "7438fed3ff63928a2f75a6290914008df45f39d4d5078106943f3f03736f72ed"
+}
